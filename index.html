@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HealthyDz_25 - صحتك في صحنك</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#3f4a3b",
+                        "tertiary": "#b80013",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#005305",
+                        "inverse-on-surface": "#f0f1f1",
+                        "on-error": "#ffffff",
+                        "background": "#f9f9f9",
+                        "surface-container-low": "#f3f3f4",
+                        "surface-container-highest": "#e2e2e2",
+                        "primary-fixed": "#93fa82",
+                        "on-secondary-fixed": "#181e00",
+                        "surface-variant": "#e2e2e2",
+                        "surface": "#f9f9f9",
+                        "tertiary-fixed": "#ffdad6",
+                        "on-tertiary-fixed": "#410002",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container": "#eeeeee",
+                        "outline": "#6f7a6a",
+                        "on-error-container": "#93000a",
+                        "outline-variant": "#becab7",
+                        "on-surface": "#1a1c1c",
+                        "secondary-fixed": "#dfe8b1",
+                        "on-secondary-container": "#60683d",
+                        "tertiary-fixed-dim": "#ffb4ac",
+                        "primary-container": "#1b851b",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#77dd69",
+                        "primary": "#006a09",
+                        "on-tertiary-container": "#fff8f7",
+                        "on-primary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed-variant": "#434a22",
+                        "surface-tint": "#006e0a",
+                        "on-primary-fixed": "#002201",
+                        "secondary-container": "#dfe8b1",
+                        "secondary": "#5a6237",
+                        "primary-fixed-dim": "#77dd69",
+                        "on-background": "#1a1c1c",
+                        "surface-dim": "#dadada",
+                        "secondary-fixed-dim": "#c3cb97",
+                        "inverse-surface": "#2f3131",
+                        "surface-bright": "#f9f9f9",
+                        "error-container": "#ffdad6",
+                        "tertiary-container": "#e21a22",
+                        "on-tertiary-fixed-variant": "#93000d",
+                        "surface-container-high": "#e8e8e8",
+                        "on-primary-container": "#eeffe5",
+                        "lemon-bg": "#f3fcc4"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "48px",
+                        "gutter": "24px",
+                        "container-max": "1200px",
+                        "base": "8px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "label-bold": ["IBM Plex Sans Arabic"],
+                        "headline-md": ["IBM Plex Sans Arabic"],
+                        "body-md": ["IBM Plex Sans Arabic"],
+                        "headline-lg": ["IBM Plex Sans Arabic"],
+                        "price-display": ["IBM Plex Sans Arabic"],
+                        "body-lg": ["IBM Plex Sans Arabic"],
+                        "headline-lg-mobile": ["IBM Plex Sans Arabic"]
+                    },
+                    "fontSize": {
+                        "label-bold": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                        "headline-md": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-lg": ["40px", {"lineHeight": "52px", "fontWeight": "700"}],
+                        "price-display": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            background-color: #f3fcc4; /* Light Lemon Base */
+            color: #1a1c1c;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="bg-surface docked full-width top-0 border-b-2 border-primary z-50 sticky">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-3">
+<img alt="HealthyDz_25 Logo" class="h-12 w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5shks7YhndOiGf2NNC1MrJpwXvJAb_9LxHxqzzSx-baXFhTRgIvECJOr-wJ32Fr4daVXops2Rqa2WHaW_ntd-qs2TGyuJq97uzmNKyZSg9NGgXjbVoj9PDrFYSeKXLUUQCXcC2yodr5kgCKH5ldEcSrdV-J06OWuXz1d_gpW_AJksjk3jBf-rEd8CBsVmjk441xcpO20CHh_oCXakgQSvVaruYHDRMfPvAZcI00lCgc35sgj73hWd6rzKNNFRoDR2CWmnAQCQfg"/>
+<span class="font-headline-md text-headline-md font-bold text-primary">HealthyDz_25</span>
+</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="font-label-bold text-label-bold text-primary font-bold" href="#">الرئيسية</a>
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-primary transition-all" href="#">قائمة الطعام</a>
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-primary transition-all" href="#">من نحن</a>
+</nav>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-label-bold text-label-bold hover:bg-primary-container transition-colors shadow-sm">
+                ابدأ طلبك
+            </button>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[80vh] flex items-center pt-12 pb-24 px-margin-mobile md:px-margin-desktop bg-lemon-bg overflow-hidden">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center w-full">
+<!-- Text Content (Right in RTL) -->
+<div class="order-2 md:order-1 flex flex-col items-start gap-8">
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary-container leading-tight">
+                        صحتك في صحنك: <br/>
+<span class="text-primary">مأكولات صحية يومياً بقسنطينة</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">
+                        استمتع بوجبات لذيذة، متوازنة، ومحضرة يومياً بأجود المكونات المحلية لتناسب أسلوب حياتك الصحي في قلب قسنطينة.
+                    </p>
+<div class="flex gap-4">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-xl font-headline-md text-headline-md hover:scale-105 transition-transform border-2 border-primary">
+                            ابدأ طلبك الآن
+                        </button>
+<button class="bg-white text-primary border-2 border-primary px-8 py-4 rounded-xl font-headline-md text-headline-md hover:bg-primary-container hover:text-on-primary-container transition-all">
+                            تصفح المنيو
+                        </button>
+</div>
+</div>
+<!-- Hero Image (Left in RTL) -->
+<div class="order-1 md:order-2 relative">
+<div class="absolute -inset-4 bg-primary-container opacity-10 rounded-full blur-3xl animate-pulse"></div>
+<div class="relative rounded-3xl overflow-hidden border-4 border-primary shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-500">
+<img class="w-full h-full object-cover aspect-square" data-alt="A professional high-angle food photography shot of a vibrant Mediterranean salad bowl featuring grilled chicken breast, quinoa, roasted sweet potatoes, and fresh spinach. The lighting is bright and natural, highlighting the textures of the fresh vegetables. The plate is white ceramic set against a soft light-lemon wooden background, evoking a fresh and appetizing atmosphere. The colors are rich with greens, oranges, and deep reds." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCa51WpiD1I1_qtwqHxFU0gYFCT7mRsFWKUdYowLoaCbPTItzz53mHiLICgDYE3fWfkCWkZvYqMsTTlAt7ii4BgUAQNcLuMMFeT0jOoD4HsrP1NGBZHZZsGEZ5QleEDRVgn8nGKN4-pT7ZaGOWoeVKxCWmmby5DuPeY_SR_mw6J-_InbOFsv8_XNifUV3kJWwk2AGR6LN5_WjoZd2Lxfoe1xrxEb_ocShpsXqbBJIRa2yDaAi9WBIFsqTl0XgbxDiJOBOGZcCBbxQ"/>
+</div>
+<!-- Floating Badge -->
+<div class="absolute -bottom-6 -right-6 bg-white border-2 border-primary p-4 rounded-2xl shadow-xl flex items-center gap-3">
+<div class="bg-primary text-on-primary w-12 h-12 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">verified</span>
+</div>
+<div>
+<p class="text-xs font-label-bold text-on-surface-variant">سعرات مدروسة</p>
+<p class="text-primary font-bold">100% طبيعي</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Benefits Section -->
+<section class="py-20 bg-white border-y border-outline-variant">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="flex flex-col items-center text-center gap-4 group">
+<div class="w-20 h-20 bg-primary-container/10 border-2 border-primary text-primary rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl">nutrition</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary">مكونات طازجة</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">نختار خضرواتنا ولحومنا يومياً من مزارع قسنطينة المحلية لضمان الجودة.</p>
+</div>
+<div class="flex flex-col items-center text-center gap-4 group">
+<div class="w-20 h-20 bg-primary-container/10 border-2 border-primary text-primary rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl">restaurant</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary">سعرات محسوبة</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">كل وجبة تأتي مع تفصيل كامل للسعرات والماكروز لتسهيل تتبع حميتك.</p>
+</div>
+<div class="flex flex-col items-center text-center gap-4 group">
+<div class="w-20 h-20 bg-primary-container/10 border-2 border-primary text-primary rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl">local_shipping</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary">توصيل سريع</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">نصلك أينما كنت في قسنطينة في أسرع وقت لنحافظ على حرارة وجبتك.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Meals Row 1 -->
+<section class="py-20 px-margin-mobile md:px-margin-desktop overflow-hidden">
+<div class="max-w-container-max mx-auto mb-10 flex justify-between items-end">
+<div>
+<span class="text-primary font-label-bold tracking-widest block mb-2">الأكثر طلباً</span>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-primary-container">أطباق الغداء المميزة</h2>
+</div>
+<div class="flex gap-2">
+<button class="w-12 h-12 border-2 border-primary text-primary rounded-full flex items-center justify-center hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+<button class="w-12 h-12 border-2 border-primary text-primary rounded-full flex items-center justify-center hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+</div>
+</div>
+<div class="flex gap-gutter overflow-x-auto no-scrollbar pb-8 max-w-container-max mx-auto">
+<!-- Meal Card 1 -->
+<div class="min-w-[300px] bg-white border border-primary rounded-xl overflow-hidden hover:shadow-xl transition-all">
+<div class="h-48 relative">
+<img class="w-full h-full object-cover" data-alt="A professional close-up of a healthy salmon bowl with asparagus, roasted cherry tomatoes, and a lemon wedge. The salmon fillet is perfectly grilled with crispy skin and set on a bed of wild rice. Vibrant herbal greens garnish the top. Clean, high-contrast photography with a focus on fresh ingredients and bright colors." src="https://lh3.googleusercontent.com/aida-public/AB6AXuByFTqRvqdV-t__rOMuSSFL8KttkyBLDqKpdHsP8VUSEmUZPsSJtuCLUeY9RkpOw8p3aoTlY3jhOFHMWRc437uHQEdxHny1c3Ivm0SJ9dstgl7gDULYsHA6FzF_VRgWY0HPEWadhC5KWGrnip9K3LZCzDGRhmRxWQWhctKnFMBEGpCtXGqL84lrDr9yK2asrgqm4FRizcUXJMhXGIN6tQiXUu6QK8c9qeQ-Tiw0p4aFvHM9sUmux8E2UzLe1dscMVFSEXF60D2i9w"/>
+<span class="absolute top-4 left-4 bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full text-xs font-bold">جديد</span>
+</div>
+<div class="p-6 flex flex-col gap-3">
+<h3 class="font-headline-md text-headline-md text-primary">سلمون مشوي بالليمون</h3>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-bold">
+<span class="material-symbols-outlined text-sm">bolt</span>
+                            450 سعرة حرارية
+                        </div>
+<div class="flex justify-between items-center mt-2">
+<span class="font-price-display text-price-display text-tertiary">1400 دج</span>
+<button class="bg-primary text-on-primary w-10 h-10 rounded-lg flex items-center justify-center hover:bg-primary-container">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Meal Card 2 -->
+<div class="min-w-[300px] bg-white border border-primary rounded-xl overflow-hidden hover:shadow-xl transition-all">
+<div class="h-48 relative">
+<img class="w-full h-full object-cover" data-alt="A delicious salad with grilled chicken, avocado slices, and mixed greens on a dark plate. The avocado is perfectly ripe, and the chicken has golden grill marks. A side of balsamic glaze is visible. The aesthetic is clean and modern, highlighting the nutritious nature of the meal." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCly322DCvF5g9axLR-jI1eSQQmQ9lrjlDp0HrA_ICuowUOosSpMe6ec-51uPQhkMgpQKZH9EY7m19jor0Tz2ZLuQwLiW5fjnR0Zq_SgAwyuLtfBHt0-zQVOoN2upAw0ZkOgHYSw7YyeM20pqByzpT_Vhbot_2lSxLy-bJ5wkDJNDwLyknGiiIpeAQUIcZvmLpDgjolDfVEY188ndJ4-eO_-xOk0j4gLlNyh0LXY0emaqrb50IkHFcvM69-t7r49p7YVmGkJl91A"/>
+</div>
+<div class="p-6 flex flex-col gap-3">
+<h3 class="font-headline-md text-headline-md text-primary">سلطة الدجاج والأفوكادو</h3>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-bold">
+<span class="material-symbols-outlined text-sm">bolt</span>
+                            380 سعرة حرارية
+                        </div>
+<div class="flex justify-between items-center mt-2">
+<span class="font-price-display text-price-display text-tertiary">950 دج</span>
+<button class="bg-primary text-on-primary w-10 h-10 rounded-lg flex items-center justify-center hover:bg-primary-container">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Meal Card 3 -->
+<div class="min-w-[300px] bg-white border border-primary rounded-xl overflow-hidden hover:shadow-xl transition-all">
+<div class="h-48 relative">
+<img class="w-full h-full object-cover" data-alt="Healthy vegetarian pasta with fresh pesto sauce, pine nuts, and roasted vegetables like zucchini and bell peppers. The pasta is al dente and coated in a bright green herbal sauce. The composition is elegant and focuses on the vivid green colors of the herbs." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBS4V_9jU7JPgGLKIKHIywA94pFTGrItpSngPgDC4NI52rxsHWafBw5ZU0NsR19uxz2dS1lCnXSO8w9H8GGf7WUBHgf9ckOcJ407gy0rMknBPqCdufQcouO4Md4kq0UZthi2lZILFBuxym9kVZJE1EcjdZPeNXCr236MT32RhIU7j-Onefn8g0oEkkOmrLEfgOM3T_WGSXqfhYWGx2eZaet7TdwLa0VF3XOr7nXLjpPZE10vmv-0z0T21VOBZyS4BwLXtlJ0pZ4JA"/>
+</div>
+<div class="p-6 flex flex-col gap-3">
+<h3 class="font-headline-md text-headline-md text-primary">باستا القمح الكامل بالبيستو</h3>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-bold">
+<span class="material-symbols-outlined text-sm">bolt</span>
+                            520 سعرة حرارية
+                        </div>
+<div class="flex justify-between items-center mt-2">
+<span class="font-price-display text-price-display text-tertiary">800 دج</span>
+<button class="bg-primary text-on-primary w-10 h-10 rounded-lg flex items-center justify-center hover:bg-primary-container">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Meal Card 4 -->
+<div class="min-w-[300px] bg-white border border-primary rounded-xl overflow-hidden hover:shadow-xl transition-all">
+<div class="h-48 relative">
+<img class="w-full h-full object-cover" data-alt="Lean beef steak sliced neatly on a bed of roasted root vegetables including carrots and parsnips. A sprig of rosemary sits on top. The plate is a rustic ceramic against a clean background, emphasizing high-protein healthy eating." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhVLswGSBuwvNamAdMAWoECdGRvgPGRIxlH_cCKDK43PqD_oH_ppTqNltoHt0ekTtekVzgm3UdOzOICtjlqJNBl8Vt6OjGZY8hzoiSKzm0nDpcYbBeo0G8ZKV8BwfKzEdLnKQnX6gRrn2vszpBuSfjl-PByKiXI6Jr6dISoVJfYOi_sQK9FDrzQFTe7NTWiBFDpOJzc_qDOM8liHQOCuZ_Lf5LmKde8y2Rrni5YpBCugExHXlcyNB02kZxf99nSxvPKJp7xjrukg"/>
+</div>
+<div class="p-6 flex flex-col gap-3">
+<h3 class="font-headline-md text-headline-md text-primary">ستيك بقري مع خضار مشوية</h3>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-bold">
+<span class="material-symbols-outlined text-sm">bolt</span>
+                            610 سعرة حرارية
+                        </div>
+<div class="flex justify-between items-center mt-2">
+<span class="font-price-display text-price-display text-tertiary">1650 دج</span>
+<button class="bg-primary text-on-primary w-10 h-10 rounded-lg flex items-center justify-center hover:bg-primary-container">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Meals Row 2 -->
+<section class="py-20 px-margin-mobile md:px-margin-desktop bg-primary/5">
+<div class="max-w-container-max mx-auto mb-10">
+<span class="text-primary font-label-bold tracking-widest block mb-2">وجبات خفيفة</span>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-primary-container">سناك وحلويات صحية</h2>
+</div>
+<div class="flex gap-gutter overflow-x-auto no-scrollbar pb-8 max-w-container-max mx-auto">
+<!-- Snack Card 1 -->
+<div class="min-w-[300px] bg-white border border-primary rounded-xl overflow-hidden hover:shadow-xl transition-all">
+<div class="h-48 relative">
+<img class="w-full h-full object-cover" data-alt="A jar of overnight oats topped with fresh berries, sliced almonds, and a drizzle of honey. The layers of oats and yogurt are clearly visible through the glass. The photography is soft and breakfast-themed, with warm morning light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHpDtpY3ycz0QSOZJH5KA7AkSdgy_SUo8UD9woTwhoXTjhckQceGCQfSXQn22r4B4_7G-rhhbXC3VqtjqQBh4wiGFxyBd8pEMlxt1oW8p7PYfNPG-qPU6_h0fpavSXGr5vVXn76DouFQtxdA3UJBpSapB8NjC-IuHc2ZFzSdortowepie9oq_s9nvOlsZDYKc09vwC7C-ZGMbFRwa9FX3SpUEd8G_OT_TEgvmgvS7Uzje7EoUbFmHA6xXSxjz80be8ycJtU9OPUQ"/>
+</div>
+<div class="p-6 flex flex-col gap-3">
+<h3 class="font-headline-md text-headline-md text-primary">أوفيرنايت أوتس بالتوت</h3>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-bold">
+<span class="material-symbols-outlined text-sm">bolt</span>
+                            290 سعرة حرارية
+                        </div>
+<div class="flex justify-between items-center mt-2">
+<span class="font-price-display text-price-display text-tertiary">450 دج</span>
+<button class="bg-primary text-on-primary w-10 h-10 rounded-lg flex items-center justify-center hover:bg-primary-container">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Snack Card 2 -->
+<div class="min-w-[300px] bg-white border border-primary rounded-xl overflow-hidden hover:shadow-xl transition-all">
+<div class="h-48 relative">
+<img class="w-full h-full object-cover" data-alt="A plate of energy protein balls made with dates, nuts, and cocoa powder. Some are rolled in coconut shavings. They look rich and fudgy, styled professionally with a minimalist background that highlights the healthy ingredients." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC66ussD7OUd2IkCJP8ISZWTbKgtBJss7jyb7PEf-Ce5Yn7KfjRqH3Ljv0NqU4tHs8b189lMYfwVHghwCCRHbxgp2AFljxF9rUB71Q7LJGDVqa4_SeIXkBeFQD_I7Jk1K9sE4gwigY521NEcJb3F5JqkQdm7pvwqzuZ-WmogVjGVWeKvg7om0foNxrGBoxm0njkDb7XaPq4gwkKao9284T5JhUof1c96O5ixQzRznCDWhrSLWEYVDZJ-x342-dyOkE95LtdahLFhQ"/>
+</div>
+<div class="p-6 flex flex-col gap-3">
+<h3 class="font-headline-md text-headline-md text-primary">كرات الطاقة بالتمر والجوز</h3>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-bold">
+<span class="material-symbols-outlined text-sm">bolt</span>
+                            150 سعرة حرارية
+                        </div>
+<div class="flex justify-between items-center mt-2">
+<span class="font-price-display text-price-display text-tertiary">300 دج</span>
+<button class="bg-primary text-on-primary w-10 h-10 rounded-lg flex items-center justify-center hover:bg-primary-container">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Snack Card 3 -->
+<div class="min-w-[300px] bg-white border border-primary rounded-xl overflow-hidden hover:shadow-xl transition-all">
+<div class="h-48 relative">
+<img class="w-full h-full object-cover" data-alt="Greek yogurt bowl with granola and fresh pomegranate seeds. A clean, high-key shot showing the creamy texture of the yogurt and the vibrant red seeds. The lighting is crisp and refreshing." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRUSmp_3LNLkWVaePr3QAHaCR7afC9Qzjy2VrGnG_rwWyOPQTH2I19wXJza2VjlLUMtNdmkwfjrHyR3mtd4AY1rPsRoI1odu-8acidou5quDLmrgRLX0rdl6a_YJhjOSQ1gtVLObix0FvCeb2aCzeTdGYv_FXD6LfU-gBkz3Ffmz-UMIbwJX0B1QyQg-7kyELLXl8dOAcGXVOXHl_YZMr0lgFRQNOLx0UWG7VF_MkjNNBuWpg4otwtqkFQhA3P8cMilA_zXT7rQQ"/>
+</div>
+<div class="p-6 flex flex-col gap-3">
+<h3 class="font-headline-md text-headline-md text-primary">زبادي يوناني بالرمان</h3>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-bold">
+<span class="material-symbols-outlined text-sm">bolt</span>
+                            210 سعرة حرارية
+                        </div>
+<div class="flex justify-between items-center mt-2">
+<span class="font-price-display text-price-display text-tertiary">500 دج</span>
+<button class="bg-primary text-on-primary w-10 h-10 rounded-lg flex items-center justify-center hover:bg-primary-container">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- How it Works -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-white">
+<div class="max-w-container-max mx-auto text-center mb-16">
+<h2 class="font-headline-lg text-primary mb-4">كيف تطلب وجبتك؟</h2>
+<div class="w-24 h-1 bg-tertiary mx-auto"></div>
+</div>
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-3 gap-16 relative">
+<!-- Connecting Line (Desktop) -->
+<div class="hidden md:block absolute top-1/2 left-0 w-full h-1 bg-primary-container opacity-20 -translate-y-1/2 z-0"></div>
+<div class="relative z-10 flex flex-col items-center gap-6">
+<div class="w-20 h-20 bg-primary text-on-primary rounded-full flex items-center justify-center text-3xl font-bold border-4 border-white shadow-lg">1</div>
+<h3 class="font-headline-md text-primary">اختر وجبتك</h3>
+<p class="text-on-surface-variant">تصفح قائمتنا المتنوعة واختر ما يناسب ذوقك وأهدافك الصحية.</p>
+</div>
+<div class="relative z-10 flex flex-col items-center gap-6">
+<div class="w-20 h-20 bg-primary text-on-primary rounded-full flex items-center justify-center text-3xl font-bold border-4 border-white shadow-lg">2</div>
+<h3 class="font-headline-md text-primary">أرسل الطلب</h3>
+<p class="text-on-surface-variant">حدد موقعك في قسنطينة وأكد طلبك بضغطة زر واحدة.</p>
+</div>
+<div class="relative z-10 flex flex-col items-center gap-6">
+<div class="w-20 h-20 bg-primary text-on-primary rounded-full flex items-center justify-center text-3xl font-bold border-4 border-white shadow-lg">3</div>
+<h3 class="font-headline-md text-primary">استمتع بصحتك</h3>
+<p class="text-on-surface-variant">استلم وجبتك طازجة واستمتع بمذاق يجمع بين الصحة واللذة.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container full-width border-t border-outline-variant">
+<div class="w-full py-12 px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-start gap-8 max-w-container-max mx-auto mb-20 md:mb-0">
+<div class="flex flex-col gap-4 max-w-sm">
+<div class="flex items-center gap-3">
+<img alt="Logo" class="h-10 w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5shks7YhndOiGf2NNC1MrJpwXvJAb_9LxHxqzzSx-baXFhTRgIvECJOr-wJ32Fr4daVXops2Rqa2WHaW_ntd-qs2TGyuJq97uzmNKyZSg9NGgXjbVoj9PDrFYSeKXLUUQCXcC2yodr5kgCKH5ldEcSrdV-J06OWuXz1d_gpW_AJksjk3jBf-rEd8CBsVmjk441xcpO20CHh_oCXakgQSvVaruYHDRMfPvAZcI00lCgc35sgj73hWd6rzKNNFRoDR2CWmnAQCQfg"/>
+<span class="font-headline-md text-headline-md text-primary">HealthyDz_25</span>
+</div>
+<p class="text-on-surface-variant font-body-md">نحن نهتم بصحتك في قسنطينة، نقدم وجبات مدروسة بعناية لتناسب احتياجاتك اليومية من الطاقة والغذاء.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-bold text-primary">روابط سريعة</h4>
+<div class="flex flex-col gap-2">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">سياسة الخصوصية</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">اتصل بنا</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">قائمة الطعام</a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-bold text-primary">تواصل معنا</h4>
+<div class="flex gap-4">
+<a class="w-10 h-10 bg-primary-container/20 text-primary rounded-full flex items-center justify-center hover:bg-primary hover:text-on-primary transition-all" href="#">
+<span class="material-symbols-outlined">face_nod</span>
+</a>
+<a class="w-10 h-10 bg-primary-container/20 text-primary rounded-full flex items-center justify-center hover:bg-primary hover:text-on-primary transition-all" href="#">
+<span class="material-symbols-outlined">photo_camera</span>
+</a>
+<a class="w-10 h-10 bg-primary-container/20 text-primary rounded-full flex items-center justify-center hover:bg-primary hover:text-on-primary transition-all" href="#">
+<span class="material-symbols-outlined">call</span>
+</a>
+</div>
+<p class="text-on-surface-variant font-body-md">0555-00-25-25</p>
+</div>
+</div>
+<div class="w-full py-6 px-margin-mobile md:px-margin-desktop bg-surface-container flex flex-col items-center gap-2 border-t border-outline-variant/30">
+<p class="font-body-md text-on-surface-variant">© 2024 HealthyDz_25 - قسنطينة</p>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-16 px-4 pb-safe bg-surface border-t-2 border-primary shadow-lg">
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-bold text-[10px]">الرئيسية</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="font-label-bold text-[10px]">طلباتي</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-bold text-[10px]">حسابي</span>
+</a>
+</nav>
+</body></html>
